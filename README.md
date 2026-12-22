@@ -32,7 +32,7 @@ The objective is to explore Netflix's content distribution, understand ratings, 
 - Data Interpretation
 - Analytical Thinking
 ## Dashboard Preview
-![Netflix Dashboard](Images/Netflix_Dashboard.png)
+Use ![Netflix Dashboard](./Netflix_Dashboard.png) rather than [Netflix Dashboard](./Netflix_Dashboard.png). The exclamation mark makes GitHub display the image instead of showing only a clickable link.
 ## Conclusion
 This project demonstrates how Tableau can be used to analyze and visualize Netflix content data through an interactive dashboard.
 **Project Status:** Completed
